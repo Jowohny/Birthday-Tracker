@@ -14,6 +14,17 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, what!")
+            Divider()
+            HStack {
+                Text("What is going on here?")
+                Spacer()
+                Image(systemName: "arrow.2.circlepath.circle")
+            }
+            HStack {
+                Text("Here is what is going on...")
+                Spacer()
+                Image(systemName: "arrow.2.circlepath.circle")
+            }
         }
         .padding()
     }
